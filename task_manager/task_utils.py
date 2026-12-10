@@ -48,7 +48,7 @@ def view_pending_tasks(tasks=tasks):
 
     for i, task in pending:
         print(
-            f"{i}. {task['title']} - {task['description']} (Due: {task['due_date']})"
+            f"{i + 1}. {task['title']} - {task['description']} (Due: {task['due_date']})"
         )
     return [task for _, task in pending]
 

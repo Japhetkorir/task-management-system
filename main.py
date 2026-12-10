@@ -25,7 +25,7 @@ def main():
             view_pending_tasks()
             raw_index = input("Enter the task index to mark as complete: ")
             try:
-                index = int(raw_index)
+                index = int(raw_index) - 1
             except ValueError:
                 print("Error: Please enter a valid integer index.")
             else:
