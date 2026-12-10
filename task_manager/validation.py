@@ -9,6 +9,9 @@ def validate_task_title(title):
     if len(title) == 0:
         print("Error: Task title cannot be empty.")
         return False
+    if len(title) > 100:
+        print("Error: Task title cannot exceed 100 characters.")
+        return False
     return True
 
 
@@ -20,11 +23,13 @@ def validate_task_description(description):
     if len(description) == 0:
         print("Error: Task description cannot be empty.")
         return False
+    if len(description) > 500:
+        print("Error: Task description cannot exceed 500 characters.")
+        return False
     return True
 
 
 def validate_due_date(due_date):
-    
     try:
         if not isinstance(due_date, str):
             raise ValueError("Due date cannot be empty.")
